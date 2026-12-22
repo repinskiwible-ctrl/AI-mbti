@@ -1,0 +1,782 @@
+{
+  "schemaVersion": 1,
+  "id": "xinge-mbti-atlas-2026",
+  "site": {
+    "title": "心格 XINGE",
+    "subtitle": "你的性格，\n不止四个字母。",
+    "description": "60 道贴近日常的选择题，从四个维度读懂你的能量、感知、决策与节奏。找一张属于你的人格底片，也看见那些还没被打开的可能。",
+    "disclaimer": "「心格」是 MBTI 风格的趣味自我探索，仅供娱乐与认识自己，不是官方 MBTI 测评，也不构成专业心理测评或诊断。",
+    "resultIntro": "你的人格底片 · MBTI 趣味倾向",
+    "startLabel": "开启人格探索",
+    "themeColor": "#5A4DE0"
+  },
+  "settings": {
+    "scalePoints": 5,
+    "scaleLabels": [
+      "完全不像我",
+      "不太像我",
+      "一半一半",
+      "比较像我",
+      "非常像我"
+    ],
+    "perPage": 5,
+    "selection": "all",
+    "perPole": 2,
+    "shuffle": true,
+    "showEditor": false
+  },
+  "dimensions": [
+    {
+      "id": "energy",
+      "name": "能量方向",
+      "role": "main",
+      "tiePoleId": "introversion",
+      "poles": [
+        {
+          "id": "extraversion",
+          "code": "E",
+          "name": "外倾探索",
+          "description": "你从互动与外部世界汲取能量。交换想法、认识新朋友、投入新鲜体验，常常让你越聊越有精神。"
+        },
+        {
+          "id": "introversion",
+          "code": "I",
+          "name": "内倾蓄能",
+          "description": "你更习惯回到自己的内心整理世界。独处、深聊与一段不被打扰的时间，是你最稳妥的充电方式。"
+        }
+      ]
+    },
+    {
+      "id": "information",
+      "name": "信息感知",
+      "role": "main",
+      "tiePoleId": "intuition",
+      "poles": [
+        {
+          "id": "sensing",
+          "code": "S",
+          "name": "实感观察",
+          "description": "你信任看得见、摸得着的细节与经验，擅长把想法落到具体处，也更容易发现当下正在发生什么。"
+        },
+        {
+          "id": "intuition",
+          "code": "N",
+          "name": "直觉联想",
+          "description": "你对可能性、隐喻与事物之间的联系很敏感，常从一个点跳到更远处，先看见全貌，再回头补细节。"
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "name": "决策方式",
+      "role": "main",
+      "tiePoleId": "feeling",
+      "poles": [
+        {
+          "id": "thinking",
+          "code": "T",
+          "name": "理性剖析",
+          "description": "面对选择，你习惯先问“这件事合不合理”。厘清标准、比较利弊、保持一致，会让你更有把握。"
+        },
+        {
+          "id": "feeling",
+          "code": "F",
+          "name": "共情权衡",
+          "description": "你做决定时会认真考虑人的感受与价值排序。一件事是否妥当，往往要看它有没有照顾到关系里的温度。"
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "生活节奏",
+      "role": "main",
+      "tiePoleId": "perceiving",
+      "poles": [
+        {
+          "id": "judging",
+          "code": "J",
+          "name": "计划掌控",
+          "description": "你偏爱清晰的目标与可预期的节奏。提前安排、及时收尾、把待办一件件划掉，会给你踏实的掌控感。"
+        },
+        {
+          "id": "perceiving",
+          "code": "P",
+          "name": "弹性随行",
+          "description": "你喜欢给变化留一点余地。保持开放、临场调整、在探索中做决定，常常让你更自在，也更有创意。"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-energy-01",
+      "dimensionId": "energy",
+      "poleId": "extraversion",
+      "text": "和一群有意思的人待在一起，我常常越聊越有精神。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-energy-02",
+      "dimensionId": "energy",
+      "poleId": "introversion",
+      "text": "忙碌社交之后，我需要一段独处的时间来恢复状态。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-energy-03",
+      "dimensionId": "energy",
+      "poleId": "extraversion",
+      "text": "遇到新鲜事，我会忍不住想马上找个人分享。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-energy-04",
+      "dimensionId": "energy",
+      "poleId": "introversion",
+      "text": "在热闹的场合里，我通常先观察一会儿，再决定要不要加入。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-energy-05",
+      "dimensionId": "energy",
+      "poleId": "extraversion",
+      "text": "认识新朋友、进入新环境，通常让我感到兴奋多过紧张。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-energy-06",
+      "dimensionId": "energy",
+      "poleId": "introversion",
+      "text": "比起认识很多人，我更珍惜少数几段深入的交流。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-energy-07",
+      "dimensionId": "energy",
+      "poleId": "extraversion",
+      "text": "需要做决定时，把想法说出来，往往能帮我把思路理清。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-info-01",
+      "dimensionId": "information",
+      "poleId": "sensing",
+      "text": "听别人介绍一件事，我会先关注具体细节：谁、在哪、怎么做。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-info-02",
+      "dimensionId": "information",
+      "poleId": "intuition",
+      "text": "看到一件普通的小事，我常常会联想到它背后的含义或可能性。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-info-03",
+      "dimensionId": "information",
+      "poleId": "sensing",
+      "text": "比起抽象的概念，亲手实践一遍更能让我真正理解。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-info-04",
+      "dimensionId": "information",
+      "poleId": "intuition",
+      "text": "我很容易被“如果……会怎样”的假设吸引。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-info-05",
+      "dimensionId": "information",
+      "poleId": "sensing",
+      "text": "描述一个地方时，我更容易记住当时的颜色、声音或具体画面。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-info-06",
+      "dimensionId": "information",
+      "poleId": "intuition",
+      "text": "我常常在别人还在讨论现状时，就已经开始想下一步的多种可能。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-info-07",
+      "dimensionId": "information",
+      "poleId": "sensing",
+      "text": "做计划时，我更相信被验证过的方法，而不是听起来很新的点子。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-decision-01",
+      "dimensionId": "decision",
+      "poleId": "thinking",
+      "text": "意见不一致时，我会先看谁的理由更充分，而不是急着照顾气氛。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-decision-02",
+      "dimensionId": "decision",
+      "poleId": "feeling",
+      "text": "朋友向我倾诉时，我通常先理解他的感受，再考虑要不要给建议。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-decision-03",
+      "dimensionId": "decision",
+      "poleId": "feeling",
+      "text": "做重要选择时，我会认真想清楚：这个决定是否符合我看重的价值？",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-decision-04",
+      "dimensionId": "decision",
+      "poleId": "thinking",
+      "text": "我更容易被有逻辑的论证说服，而不是动人的故事。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-decision-05",
+      "dimensionId": "decision",
+      "poleId": "thinking",
+      "text": "评价一个方案时，我会先把标准摆出来，尽量排除个人偏好的影响。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-decision-06",
+      "dimensionId": "decision",
+      "poleId": "feeling",
+      "text": "别人情绪不好时，我很容易感受到，哪怕对方什么也没说。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-decision-07",
+      "dimensionId": "decision",
+      "poleId": "feeling",
+      "text": "如果规则伤害了具体的人，我会愿意为这个例外再争取一下。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-life-01",
+      "dimensionId": "lifestyle",
+      "poleId": "judging",
+      "text": "出门前，把行程、时间和需要带的东西安排好，会让我更安心。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-life-02",
+      "dimensionId": "lifestyle",
+      "poleId": "perceiving",
+      "text": "比起提前定好一切，我更喜欢保留临场调整的空间。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-life-03",
+      "dimensionId": "lifestyle",
+      "poleId": "judging",
+      "text": "开始一件重要的事之前，我习惯先列清单或定一个明确的截止时间。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-life-04",
+      "dimensionId": "lifestyle",
+      "poleId": "perceiving",
+      "text": "计划突然改变时，我通常能很快适应，甚至觉得有点有趣。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-life-05",
+      "dimensionId": "lifestyle",
+      "poleId": "judging",
+      "text": "手头的事情没有收尾，我很容易一直惦记着。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-life-06",
+      "dimensionId": "lifestyle",
+      "poleId": "perceiving",
+      "text": "看到有趣的新方向，即使会打乱原计划，我也愿意绕过去看看。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-life-07",
+      "dimensionId": "lifestyle",
+      "poleId": "perceiving",
+      "text": "如果有一个下午完全空着，我会兴奋地想着可以临时做点什么。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-energy-08",
+      "dimensionId": "energy",
+      "poleId": "extraversion",
+      "text": "周末如果一整天都没怎么和人说话，我会觉得有点闷。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-energy-09",
+      "dimensionId": "energy",
+      "poleId": "extraversion",
+      "text": "参加完一场尽兴的聚会，我常常还意犹未尽，想再约下一场。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-energy-10",
+      "dimensionId": "energy",
+      "poleId": "extraversion",
+      "text": "遇到拿不准的事，我习惯先找人聊聊，在对话里找突破口。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-energy-11",
+      "dimensionId": "energy",
+      "poleId": "extraversion",
+      "text": "到了陌生场合，我常常会主动和身边的人搭话。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-energy-12",
+      "dimensionId": "energy",
+      "poleId": "introversion",
+      "text": "在小组讨论里，我通常等想清楚了才开口。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-energy-13",
+      "dimensionId": "energy",
+      "poleId": "introversion",
+      "text": "刚认识一群新朋友时，我通常需要一段时间才能真正放松。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-energy-14",
+      "dimensionId": "energy",
+      "poleId": "introversion",
+      "text": "比起快速的寒暄，我更喜欢通过深聊或文字慢慢了解一个人。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-energy-15",
+      "dimensionId": "energy",
+      "poleId": "introversion",
+      "text": "我的很多想法，要先在脑海里转几圈，才会说给别人听。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-info-08",
+      "dimensionId": "information",
+      "poleId": "sensing",
+      "text": "学习新东西时，我喜欢先看一个具体的例子，再回头理解规则。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-info-09",
+      "dimensionId": "information",
+      "poleId": "sensing",
+      "text": "别人说“大概”“差不多”时，我常会忍不住追问具体是怎样的。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-info-10",
+      "dimensionId": "information",
+      "poleId": "sensing",
+      "text": "看说明书或学新技能时，我更喜欢按步骤来，而不是凭感觉摸索。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-info-11",
+      "dimensionId": "information",
+      "poleId": "sensing",
+      "text": "比起畅想十年后的世界，我更关心眼前这件事怎样落到实处。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-info-12",
+      "dimensionId": "information",
+      "poleId": "intuition",
+      "text": "听到一个故事，我常常会去想：如果结局换成另一种，会怎么样？",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-info-13",
+      "dimensionId": "information",
+      "poleId": "intuition",
+      "text": "我常常能在风马牛不相及的两件事之间，突然发现某种相似。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-info-14",
+      "dimensionId": "information",
+      "poleId": "intuition",
+      "text": "做一件事时，我很容易由此想到另一个点子，然后越想越远。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-info-15",
+      "dimensionId": "information",
+      "poleId": "intuition",
+      "text": "我喜欢讨论那些暂时没有标准答案、但很有意思的问题。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-decision-08",
+      "dimensionId": "decision",
+      "poleId": "thinking",
+      "text": "朋友来问我意见时，我通常先帮他分析事情本身，而不是先说安慰的话。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-decision-09",
+      "dimensionId": "decision",
+      "poleId": "thinking",
+      "text": "即使大多数人都赞成，只要理由站不住脚，我也会提出疑问。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-decision-10",
+      "dimensionId": "decision",
+      "poleId": "thinking",
+      "text": "发生争执时，我会尽量把事实和情绪分开来看，再判断谁有道理。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-decision-11",
+      "dimensionId": "decision",
+      "poleId": "thinking",
+      "text": "如果两个选择带来的感受差不多，我会选长期看更合理的那一个。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-decision-12",
+      "dimensionId": "decision",
+      "poleId": "feeling",
+      "text": "看电影或读书时，我很容易被角色的处境打动，甚至替他们难过很久。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-decision-13",
+      "dimensionId": "decision",
+      "poleId": "feeling",
+      "text": "在团队里，我常会先留意有没有人被忽略，或者气氛有没有变僵。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-decision-14",
+      "dimensionId": "decision",
+      "poleId": "feeling",
+      "text": "做选择时，如果我伤害了一个在乎的人，即使事情办成了，我也不会真的开心。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-decision-15",
+      "dimensionId": "decision",
+      "poleId": "feeling",
+      "text": "别人一句无心的重话，我可能会记很久，也会反复想他当时是什么意思。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-life-08",
+      "dimensionId": "lifestyle",
+      "poleId": "judging",
+      "text": "我习惯把大任务拆成几个小节点，按节奏一步步完成。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-life-09",
+      "dimensionId": "lifestyle",
+      "poleId": "judging",
+      "text": "知道接下来会发生什么，会让我更能安心享受当下。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-life-10",
+      "dimensionId": "lifestyle",
+      "poleId": "judging",
+      "text": "如果约了人，我通常会提前几分钟到，不喜欢让别人等。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-life-11",
+      "dimensionId": "lifestyle",
+      "poleId": "judging",
+      "text": "事情没有按原计划进行时，我会尽快想一个替代方案，把节奏拉回来。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-life-12",
+      "dimensionId": "lifestyle",
+      "poleId": "perceiving",
+      "text": "我常常在截止日期临近时，才觉得自己真正进入了状态。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-life-13",
+      "dimensionId": "lifestyle",
+      "poleId": "perceiving",
+      "text": "比起把每一步都想清楚，我更愿意先做起来，再边做边调整。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-life-14",
+      "dimensionId": "lifestyle",
+      "poleId": "perceiving",
+      "text": "旅行前，我通常只定好大方向，具体去哪儿常常到了当地再决定。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q-life-15",
+      "dimensionId": "lifestyle",
+      "poleId": "perceiving",
+      "text": "我的计划常常故意留白，因为我想看看途中还会遇到什么。",
+      "weight": 1,
+      "required": false
+    }
+  ],
+  "profiles": [
+    {
+      "id": "profile-istj",
+      "match": {
+        "energy": "introversion",
+        "information": "sensing",
+        "decision": "thinking",
+        "lifestyle": "judging"
+      },
+      "name": "秩序守望者",
+      "text": "你相信，可靠本身就是一种温柔。答应的事会记在心上，交到你手里的任务，通常不用别人再追第二遍。你习惯用事实、步骤和过往经验，把混乱慢慢整理成秩序。\n\n在重要的关系与长期目标里，你的优势尤其明显：稳定、守信、耐得住重复，也愿意为认定的事情承担到底。你不一定把情绪挂在嘴边，却常把在乎落实在一次次准时出现和说到做到里。\n\n偶尔，当计划被突然打乱，或别人用另一种节奏做事时，你可能会不自觉地紧绷起来。试着给“不同”留一点试验空间，也把心里那份关心说得更直白一些——你的认真，值得被更轻松地看见。"
+    },
+    {
+      "id": "profile-isfj",
+      "match": {
+        "energy": "introversion",
+        "information": "sensing",
+        "decision": "feeling",
+        "lifestyle": "judging"
+      },
+      "name": "温柔守护者",
+      "text": "你有一双会留意小事的眼睛：谁今天话变少了，谁杯子空了，哪件东西放在老地方。你习惯先照顾眼前具体的人，用实际、细致又不张扬的方式，让身边的人觉得安心。\n\n你重感情，也重承诺。记住别人的喜好、提前想到一步、把共同的小日子维护得妥帖，是你表达爱的方式。很多人后来才发现，你已经默默托住了不少容易被忽略的角落。\n\n只是，你的体贴有时会跑在自己的需要前面。明明累了，却还是先答应别人；受了委屈，也习惯说“没关系”。练习把自己的需要也当成一件正事，学会在过度付出前停一停——你同样值得被认真照顾。"
+    },
+    {
+      "id": "profile-infj",
+      "match": {
+        "energy": "introversion",
+        "information": "intuition",
+        "decision": "feeling",
+        "lifestyle": "judging"
+      },
+      "name": "深海提灯人",
+      "text": "你常能越过表面的热闹，看见一个人真正卡在哪里，也能从零散的信息里摸到事情的长线脉络。你不太满足于“大家都这样”，更想知道：它为什么发生，又可以走向哪里？\n\n你对人有很深的共情，却不是没有边界的附和。一旦找到自己认同的价值与愿景，你会安静而持久地投入，在理想和现实之间搭桥，也希望自己的努力能留下一点真正的改变。\n\n由于感受得太深，你有时会把别人的情绪也背在自己身上，或因为“想得太远”而迟迟不敢行动。记得，你不必一次照亮整片海；先照顾好手里那盏灯，把想做的事拆成一个今天能完成的小步骤。"
+    },
+    {
+      "id": "profile-intj",
+      "match": {
+        "energy": "introversion",
+        "information": "intuition",
+        "decision": "thinking",
+        "lifestyle": "judging"
+      },
+      "name": "远见建筑师",
+      "text": "你习惯先在脑海里搭好整张地图，再决定第一步往哪里迈。面对复杂的局面，你会迅速抽出关键变量、推演可能的走向，并本能地寻找更高效、更本质的解法。\n\n独立、长线、目标清晰，是你的底色。你不太会被多数人的看法带走，一旦判断一件事值得做，就愿意长期打磨，把别人眼里的“还很远”一步步变成清晰的系统。\n\n不过，并不是所有人都习惯用同一张蓝图思考。你的直接和高效，有时会被听成冷淡；你对自己很苛刻，也容易低估关系与情绪在结果中的分量。放慢半拍，把你的推理说出来，也听听那些暂时无法量化的感受——它们同样是有用的信息。"
+    },
+    {
+      "id": "profile-istp",
+      "match": {
+        "energy": "introversion",
+        "information": "sensing",
+        "decision": "thinking",
+        "lifestyle": "perceiving"
+      },
+      "name": "冷静拆解师",
+      "text": "你不太爱听空泛的道理，更相信亲手试过、亲眼看过的东西。遇到问题时，你容易迅速抓出关键，找到最省力的解决路径，然后干净利落地动手。\n\n你重视自由，情绪稳定，危机里反而格外清醒。面对突发状况，别人还在讨论怎么办，你可能已经动手排查。你不喜欢被条条框框绑住，却往往能把真实世界里的麻烦处理得很漂亮。\n\n有时，你更愿意用“我来解决”代替“我们聊聊”，也可能因为享受当下而把长期安排往后放。试着把过程多说一点，让别人知道你的安静不等于不在乎；偶尔给未来设个小节点，会让你的自由更从容。"
+    },
+    {
+      "id": "profile-isfp",
+      "match": {
+        "energy": "introversion",
+        "information": "sensing",
+        "decision": "feeling",
+        "lifestyle": "perceiving"
+      },
+      "name": "自由调色师",
+      "text": "你对当下的色彩、气味、动作和情绪有种天然的敏感。你不一定急着解释世界，更愿意先真实地体验它，再用自己的方式——一种审美、一个动作、一份体贴——把感受表达出来。\n\n你的内心有很坚定的价值标准，只是通常不靠争辩来证明。你尊重差异，不喜欢强加，也不愿被过度安排。对真正喜欢的人与事，你的温柔、专注和忠诚远比表面看到的深。\n\n面对冲突或长期规划时，你可能会选择先退一步，把不舒服留在心里，也容易在“现在想要”和“以后需要”之间摇摆。试着把边界说出口，哪怕只是一句“这次我不太想”；你的温柔不必总以委屈自己为代价。"
+    },
+    {
+      "id": "profile-infp",
+      "match": {
+        "energy": "introversion",
+        "information": "intuition",
+        "decision": "feeling",
+        "lifestyle": "perceiving"
+      },
+      "name": "月光理想家",
+      "text": "你的内心有一座丰富而安静的花园：细腻的感受、鲜明的价值感，还有对人和世界不轻易熄灭的善意。你常能敏锐地察觉一句话背后的情绪，也愿意认真对待那些看似“不切实际”的愿望。\n\n你不喜欢被粗暴地归类，更愿意忠于自己真实的感受。一旦某件事与你的价值观深深相连，你会展现出惊人的专注与韧性，用创造、文字或温柔的坚持，把心里的世界慢慢带到现实里。\n\n当理想和现实落差太大，或者必须面对冷硬的规则与冲突时，你容易回到内心反复咀嚼，甚至一时不知如何开口。别急着责怪自己“不够果断”。先保护好自己的能量，再选一件小事把它做出来——你的理想，需要落地的日常来保护。"
+    },
+    {
+      "id": "profile-intp",
+      "match": {
+        "energy": "introversion",
+        "information": "intuition",
+        "decision": "thinking",
+        "lifestyle": "perceiving"
+      },
+      "name": "奇思探索者",
+      "text": "你的大脑像一间从不熄灯的工作室：一个新问题刚冒出来，就不自觉地想拆开看看它到底怎么运作。你热爱概念、逻辑和可能性，享受从“不对”里找出更精确的“对”。\n\n你不容易被权威或流行说服，更愿意相信经得起推敲的东西。面对复杂问题，你常能看到别人想不到的角度，也能敏锐指出系统里那个一直没被说出口的漏洞。\n\n但思考很容易变成一种更舒服的拖延：模型已经升级了好几版，现实中的第一步却还没迈出去。同时，你的质疑若来得太快，别人可能会先感到被否定。给别人一点跟上来的时间，也提醒自己——一个做到六十分的真实版本，比脑海里的一百分更有用。"
+    },
+    {
+      "id": "profile-estp",
+      "match": {
+        "energy": "extraversion",
+        "information": "sensing",
+        "decision": "thinking",
+        "lifestyle": "perceiving"
+      },
+      "name": "现场行动派",
+      "text": "你天生懂得如何和真实世界打交道。看到机会，你更想先上场试试，而不是等到万事俱备。临场反应快、观察力敏锐，让你常常能在一片混乱里迅速找到最有效的下一步。\n\n你享受有张力的现场，也懂得调动气氛。你的表达直接、有感染力，不害怕试错，面对陌生环境往往比旁人更快进入状态。比起遥远的假设，你相信行动本身会带来更清楚的答案。\n\n不过，速度和掌控感偶尔也会让你显得没有耐心：话说得太快，决定下得太早，或者对需要长期铺垫的事失去兴趣。下一次准备立刻行动前，多问一句“还有什么可能没想到？”给后果留一点时间，你的行动力会更有分量。"
+    },
+    {
+      "id": "profile-esfp",
+      "match": {
+        "energy": "extraversion",
+        "information": "sensing",
+        "decision": "feeling",
+        "lifestyle": "perceiving"
+      },
+      "name": "快乐聚光体",
+      "text": "你有一种让普通时刻发亮的能力。走进一个房间，你常能很快感受到气氛，并用一句玩笑、一点热情或一个贴心的小举动，把人与人之间的距离拉近。\n\n你热爱具体而鲜活的生活：好吃的、好玩的、好看的，以及和喜欢的人待在一起的每一刻。你的情绪来去坦荡，表达直接，不吝啬赞美，也愿意把快乐分享给身边的人。\n\n但热闹散场后，你也需要面对不想碰的枯燥任务或长远选择。你的柔软让你容易被别人的情绪牵动，有时为了不让气氛变冷，会把自己的需要往后放。学会拒绝一点、沉淀一点，快乐就不只属于当下，也能成为你走远路的能量。"
+    },
+    {
+      "id": "profile-enfp",
+      "match": {
+        "energy": "extraversion",
+        "information": "intuition",
+        "decision": "feeling",
+        "lifestyle": "perceiving"
+      },
+      "name": "灵感点火者",
+      "text": "你的脑袋里仿佛随时在放烟花：一个念头会引出三个新方向，一段对话可能点亮一整晚的灵感。你热爱人，也热爱可能性，尤其喜欢看见一个人眼里突然有了光。\n\n你真诚、有感染力，很会鼓励别人，也能迅速嗅到事情里那些新鲜有趣的部分。只要某件事和你的价值观、热情或某个人产生了连接，你就能投入惊人的能量，把气氛和局面一起带动起来。\n\n你的挑战往往不在“开始”，而在“继续”：兴趣来得快，热情也可能被下一个新鲜念头带走，最后留下一排做到一半的草稿。别把收尾当成对自由的背叛。找一个能提醒你、也能让你倾诉的节奏，把最想做的事推进到下一个里程碑，你的灵感才更有可能长成真正的作品。"
+    },
+    {
+      "id": "profile-entp",
+      "match": {
+        "energy": "extraversion",
+        "information": "intuition",
+        "decision": "thinking",
+        "lifestyle": "perceiving"
+      },
+      "name": "观点冲浪者",
+      "text": "你享受思维碰撞时那一下“啪”的亮光。一个习以为常的说法，你会本能地想翻到背面看看：它真的成立吗？有没有另一条路？这种对可能性的好奇，让你总能给沉闷的讨论带来新空气。\n\n你反应快，联想丰富，擅长在不确定中即兴发挥，也很懂得用幽默和反问松动僵局。你不害怕质疑，更不把不同意见当成针对自己；对你来说，观点被挑战，反而说明游戏变得更精彩了。\n\n只是，并不是每个人都像你一样把辩论当作亲近的方式。来得太快的反驳，可能让别人觉得自己的想法没被听见；而不断追逐新主意，也会让你在枯燥的执行阶段悄悄溜走。先复述对方的重点，再抛出新角度；给一个好点子配一套落地流程，你的锋利会更有价值。"
+    },
+    {
+      "id": "profile-estj",
+      "match": {
+        "energy": "extraversion",
+        "information": "sensing",
+        "decision": "thinking",
+        "lifestyle": "judging"
+      },
+      "name": "高效掌舵手",
+      "text": "你很清楚目标在哪里，也不害怕站出来把事情组织起来。面对模糊的任务，你会迅速拆成步骤、分配时间、推动进度，让身边的人知道现在该做什么、下一步往哪里走。\n\n你重效率，也重责任。答应的事就要做到，规则一旦确定就该被认真执行。你并不只是发号施令，往往自己先扛起最重的那一段，用明确的行动力为集体带来秩序和安全感。\n\n但并不是所有问题都能靠一张清单解决，也不是所有人都愿意被推着走。你的果断有时会被听成强势，你的标准也可能无意中给别人带来压力。试着多问一句“你怎么看”，允许结果有另一种样子——真正的领导力，不只是把事情做成，也包括让同行的人愿意一起走下去。"
+    },
+    {
+      "id": "profile-esfj",
+      "match": {
+        "energy": "extraversion",
+        "information": "sensing",
+        "decision": "feeling",
+        "lifestyle": "judging"
+      },
+      "name": "暖心组织者",
+      "text": "你天生擅长看见人群里的需要：谁被冷落了，谁需要搭把手，怎样安排大家才会都自在。你把关心做进具体的细节里，也常用热情与周到，把松散的个体联结成一个有温度的圈子。\n\n你重视和谐、礼貌与共同的回忆，愿意为关系投入时间和行动。你记得住别人的重要日子，也不吝啬肯定与鼓励。很多温暖的场面背后，其实都有你提前张罗、默默补位的身影。\n\n不过，当别人没有给出你期待中的回应，或群体氛围突然变冷时，你可能会格外不安，甚至为了维持和气而咽下真实想法。请记得，一时的不快不等于关系破裂，你的价值也不取决于所有人是否满意。练习先问自己“我想要什么”，再决定如何照顾大家。"
+    },
+    {
+      "id": "profile-enfj",
+      "match": {
+        "energy": "extraversion",
+        "information": "intuition",
+        "decision": "feeling",
+        "lifestyle": "judging"
+      },
+      "name": "人群引路人",
+      "text": "你很容易注意到别人身上的潜力，也愿意主动递出那句恰到好处的鼓励。你相信人和人之间可以彼此成就，擅长把不同的声音汇聚到共同愿景里，让一个群体真的开始向同一个方向前进。\n\n你热心、有责任感，表达时既有温度也有方向感。对你来说，有意义的关系不只是彼此喜欢，更是一起成长、一起把美好的想法变成现实。因此，人们常愿意信任你、跟随你，也愿意在你面前展现更好的自己。\n\n但当你把过多注意力放在别人的成长与感受上，自己的疲惫和委屈就很容易被排到最后。并非所有路都要由你来带，也并非所有情绪都要由你来接住。学会允许自己暂时“不完美”，接受别人的关照，你点亮的灯才不会因为耗尽自己而暗下去。"
+    },
+    {
+      "id": "profile-entj",
+      "match": {
+        "energy": "extraversion",
+        "information": "intuition",
+        "decision": "thinking",
+        "lifestyle": "judging"
+      },
+      "name": "目标领航员",
+      "text": "你习惯从更大的版图看问题：目标是什么，障碍在哪里，怎样组织资源才能最快抵达。面对复杂局面，你往往能迅速抓住主线，把模糊的愿望翻译成清晰战略和可执行的时间表。\n\n你自信、果断，愿意为结果负责，也不怵于做那个拍板的人。挑战对你而言更像燃料，你享受把一件事从无到有推向更高标准的过程，并希望身边的人也拿出最好的状态。\n\n但高效的推进不等于所有人都能跟上同样的速度。你的直接有时会越过别人的情绪，而你对控制的习惯，也可能让合作者只听见指令、听不见信任。放慢一点，解释你的判断，也给不同节奏留出席位——当别人心甘情愿与你并肩，你能抵达的地方会更远。"
+    }
+  ],
+  "credits": {
+    "original": {
+      "name": "@某bit",
+      "url": "https://space.bilibili.com/30348237",
+      "visible": true
+    },
+    "project": {
+      "name": "心格 XINGE",
+      "url": "",
+      "visible": true
+    }
+  }
+}

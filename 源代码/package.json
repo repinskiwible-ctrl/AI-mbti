@@ -1,0 +1,10 @@
+{
+  "name": "xinge-mbti-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "心格 XINGE · MBTI 风格趣味人格测试网站（单文件离线版）",
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}
