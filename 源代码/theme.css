@@ -1872,17 +1872,39 @@ body {
 }
 
 .xinge-avatar__art {
+  position: relative;
   overflow: hidden;
-  aspect-ratio: 260 / 300;
+  aspect-ratio: 1100 / 1280;
   border-radius: 21px;
-  background: #fff7ee;
+  background:
+    radial-gradient(circle at 50% 47%, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.48) 36%, transparent 63%),
+    linear-gradient(155deg, color-mix(in srgb, var(--rb) 12%, #fffaf3) 0%, color-mix(in srgb, var(--ra) 10%, #fff7ec) 100%);
   box-shadow: inset 0 0 0 1px rgba(43, 35, 62, 0.08);
 }
 
-.xinge-avatar__art svg {
+.xinge-avatar__art::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(circle, rgba(72, 53, 102, 0.15) 1px, transparent 1.4px);
+  background-size: 17px 17px;
+  opacity: 0.48;
+}
+
+.xinge-avatar__art svg,
+.xinge-avatar__art img {
+  position: relative;
+  z-index: 1;
   display: block;
   width: 100%;
   height: 100%;
+}
+
+.xinge-avatar__art img {
+  object-fit: contain;
+  filter: drop-shadow(0 9px 10px rgba(44, 29, 80, 0.14));
+  user-select: none;
 }
 
 .xinge-avatar__caption {

@@ -3,7 +3,7 @@
 // 用法：node build.mjs [输出文件路径]
 // 默认将上一级目录的 index.html 重新生成。
 
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseConfig } from "./vendor/mbti-maker/src/core.mjs";
@@ -63,7 +63,26 @@ try {
     .replace("__FRAUNCES_ITALIC_B64__", inlineFont("fraunces-italic.woff2"))
     .replace(/<\/style/gi, "<\\/style");
 
+  // 16 张透明底人格形象（WebP）内嵌进单文件页面，保持 index.html 可离线直接打开。
+  const personaCodes = [
+    "INTJ", "INTP", "ENTJ", "ENTP",
+    "INFJ", "INFP", "ENFJ", "ENFP",
+    "ISTJ", "ISFJ", "ESTJ", "ESFJ",
+    "ISTP", "ISFP", "ESTP", "ESFP",
+  ];
+  const personaImages = {};
+  for (const code of personaCodes) {
+    const personaPath = path.join(here, "assets", "personas", code + ".webp");
+    if (!existsSync(personaPath)) {
+      throw new Error("找不到人格形象：" + personaPath);
+    }
+    personaImages[code] =
+      "data:image/webp;base64," + readFileSync(personaPath).toString("base64");
+  }
+  const personaData =
+    "window.XINGE_PERSONA_IMAGES=" + JSON.stringify(personaImages) + ";\n";
   const themeJs = (
+    personaData +
     readFileSync(path.join(here, "personas.js"), "utf8") +
     "\n" +
     readFileSync(path.join(here, "theme.js"), "utf8")
